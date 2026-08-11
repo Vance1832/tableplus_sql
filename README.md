@@ -70,6 +70,24 @@ psql -d scholarship_system -f sql/queries.sql
 
 The queries are read-only `SELECT` statements. Queries that use `:student_id` or `:application_id` are intended as templates: replace them with an integer ID before executing in TablePlus.
 
+## Screenshots
+
+### Database Structure
+
+![Database Structure](screenshots/database-tables.png)
+
+### Sample Data
+
+![Students Table](screenshots/students-table.png)
+
+### SQL Query and Result
+
+![Query Result](screenshots/query-result.png)
+
+### Aggregate Query
+
+![Analytics Query](screenshots/analytics-query.png)
+
 ## Repository layout
 
 ```text
