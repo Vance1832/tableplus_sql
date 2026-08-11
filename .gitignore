@@ -1,0 +1,14 @@
+# Local configuration and connection details
+.env
+.env.*
+*.env
+
+# PostgreSQL client history and local dumps
+.psql_history
+*.dump
+*.backup
+
+# OS and editor files
+.DS_Store
+.idea/
+.vscode/
